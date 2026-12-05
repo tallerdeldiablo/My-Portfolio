@@ -28,3 +28,19 @@ article h2 { font-size: 1.7rem; }
 .skills { margin-top: 2.75rem; border-top: 1px solid #bbc8bf; padding-top: 1.3rem; }
 .skills h2 { margin-bottom: 1rem; }
 dd { margin-top: .3rem; }
+
+.archive { margin-top: 2.75rem; }
+.archive ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 23rem), 1fr));
+  gap: 0 2rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.archive li { border-top: 1px solid #bbc8bf; }
+.archive a { display: grid; gap: .3rem; padding: 1rem .25rem; text-decoration: none; }
+.archive a:is(:hover, :focus-visible) .project-name { text-decoration: underline; }
+.project-name { font-size: 1.15rem; font-weight: 700; }
+.project-name span { margin-left: .25rem; font-size: .9rem; }
+.project-summary { color: #263a36; }
