@@ -1,354 +1,54 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <link
-      rel="stylesheet"
-      href="https://necolas.github.io/normalize.css/8.0.1/normalize.css"
-    />
-
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css"
-      integrity="sha384-B0vP5xmATw1+K9KRQjQERJvTumQW0nPEzvF6L/Z6nronJ3oUOFUFpCjEUQouq2+l"
-      crossorigin="anonymous"
-    />
-
-    <link rel="stylesheet" href="./assets/css/style.css" />
-
-    <script
-      type="module"
-      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
-    ></script>
-    <script
-      nomodule
-      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
-    ></script>
-
-    <title>Ricardo</title>
-  </head>
-  <body>
-    <header>
-      <nav class="navBar">
-        <div class="">Ricardo Angulo</div>    <div class="icon-So">
-          <a href="https://www.linkedin.com/in/ricoding/">
-            <ion-icon name="logo-linkedin"></ion-icon></a>
-        </div>
-        <div class="icon">
-          <a href="https://github.com/tallerdeldiablo">
-            <ion-icon name="logo-github"></ion-icon
-          ></a>
-        </div>
-        <a href="#" class="toggle">
-          <span class="hamburguer"></span>
-          <span class="hamburguer"></span>
-          <span class="hamburguer"></span
-        ></a>
-        <div class="navBar-list">
-          <ul>
-            <li>
-              <a href="#intro">Home</a>
-            </li>
-            <li>
-              <a href="#skills">Skills</a>
-            </li>
-            <li>
-              <a href="#mywork">Work</a>
-            </li>
-            
-          </ul>
-        </div>
-      </nav>
-    </header>
-
-    <!-- skills tittle  ----------------->
-
-
-    <br /><i class="fa-solid fa-user"></i>
-    <div id="titl-skil">
-      <h1 class="text-center"><br />Skills<br /><br /></h1>
-    </div>
-
-    <!-- icons skills----------------->
-
-    <div id="skillsdi" class="row justify-content-md-center">
-      <div id="intro" class="images-skills">
-        <div class="col-4 col-12-medium">
-          <section class="first">
-            <header>
-              <img
-                src="./assets/icons/icons8-html-5-50.png"
-                class="images-skills"
-                alt="logo-html"
-              />
-            </header>
-            <p>HTML</p>
-          </section>
-        </div>
-        <div class="col-4 col-12-medium">
-          <section class="first">
-            <i class="icon solid featured alt fa-bolt"></i>
-            <header>
-              <img
-                src="./assets/icons/icons8-css3-50.png"
-                class="images-skills"
-                alt="logo'-css"
-              />
-            </header>
-            <p>CSS</p>
-          </section>
-        </div>
-        <div class="col-3 col-12-medium">
-          <!-- icon JavaScript -->
-          <section class="first">
-            <i class="icon solid featured alt2 fa-star"></i>
-            <header>
-              <img
-                src="./assets/icons/icons8-javascript-50.png"
-                class="images-skills"
-                alt="logo-javascript"
-              />
-            </header>
-            <p>JavaScript</p>
-          </section>
-        </div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Ricardo Angulo's coding projects, from Salesforce automation to full-stack apps and REST APIs.">
+  <title>Ricardo Angulo | Coding projects</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="name" href="#top">Ricardo Angulo</a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="https://github.com/tallerdeldiablo">GitHub</a>
+    </nav>
+  </header>
+  <main id="top">
+    <section id="work" aria-labelledby="work-title">
+      <h1 id="work-title">Coding projects</h1>
+      <p class="intro">I build web apps, APIs, and integrations that connect forms, databases, and business tools.</p>
+      <div class="projects">
+        <article>
+          <p class="stack">Salesforce Flow · PHP · MariaDB</p>
+          <h2>Salesforce Lead Integration</h2>
+          <p>A web form creates a lead in Salesforce. A Flow schedules a follow-up task and sends the lead to a PHP webhook for storage in MariaDB.</p>
+          <a class="source" href="https://github.com/tallerdeldiablo/Salesforce" aria-label="View Salesforce Lead Integration source on GitHub">View source <span aria-hidden="true">↗</span></a>
+        </article>
+        <article>
+          <p class="stack">React · GraphQL · MongoDB</p>
+          <h2>How Broke?</h2>
+          <p>A team-built budgeting app. Add bills, update a budget, and see the spending chart change as you go.</p>
+          <a class="source" href="https://github.com/tallerdeldiablo/how-broke" aria-label="View How Broke? source on GitHub">View source <span aria-hidden="true">↗</span></a>
+        </article>
+        <article>
+          <p class="stack">Node.js · Express · Sequelize</p>
+          <h2>Digi-store</h2>
+          <p>A REST API for managing a product catalog. Create and update products, organize them by category, and assign tags.</p>
+          <a class="source" href="https://github.com/tallerdeldiablo/Digi-store" aria-label="View Digi-store source on GitHub">View source <span aria-hidden="true">↗</span></a>
+        </article>
       </div>
-    </div></div>
-
-    <div id="skillsdi" class="row justify-content-md-center">
-      <div id="intro" class="images-skills">
-        <div class="col-4 col-12-medium">
-          <section class="first">
-            <header>
-              <img
-                src="./assets/icons/mysql-50.png"
-                class="images-skills"
-                alt="logo-mysq"
-              />
-            </header>
-            <p>MySQL</p>
-          </section>
-        </div>
-        <div class="col-4 col-12-medium">
-          <section class="first">
-            <i class="icon solid featured alt fa-bolt"></i>
-            <header>
-              <img
-                src="./assets/icons/node-js-32.png"
-                class="images-skills"
-                alt="logo'-node"
-              />
-            </header>
-            <p>Nodejs</p>
-          </section>
-        </div>
-        <div class="col-3 col-12-medium">
-          <!-- icon react -->
-          <section class="first">
-            <i class="icon solid featured alt2 fa-star"></i>
-            <header>
-              <img
-                src="./assets/icons/icons8-react-50.png"
-                class="images-skills"
-                alt="logo-react"
-              />
-            </header>
-            <p>React</p>
-          </section>
-        </div>
-      </div>
-    </div></div>
-
-
-    <!-- ABOUT  ME ----------------->
-    <section class="about-section">
-      <div class="content-wrapper">
-        <h2 class="title">About me</h2>
-        <p>
-          I am a multimedia designer looking to transition into a Full Stack
-          Developer. My background is in Computer Science and Information
-          Technology.
-        </p>
-      </div>
-      <img
-        class="background"
-        src="./assets/img/webpixa.jpg"
-        alt="Alumnos estudiando"
-      />
     </section>
-    <!------------------->
-
-     <!-- My Work ----------------->
-
-        <div class="d-flex flex-column">
-          <div class="p-2"><br /></div>
-          <h2 id="my work" class="text-center">My work</h2>
-          <div class="p-2"><br /></div>
-        </div>
-        
-
-        <div id="skills" class="row row-cols-1 row-cols-md-3 g-4">
-          <div class="col">
-            <div class="card">
-              <div
-                class="bg-image hover-overlay ripple"
-                data-mdb-ripple-color="light"
-              >
-                <img src="./assets/img/project-gym.jpg" class="img-fluid" />
-                <a href="https://kelseykodes.github.io/Gymder">
-                  <div
-                    class="mask"
-                    style="background-color: rgba(251, 251, 251, 0.15)"
-                  ></div>
-                </a>
-              </div>
-              <div class="card-body">
-                <h5 class="card-title">Gymder</h5>
-                <p class="card-text">
-                  This app was a collaborative project designed for users who
-                  exercise in the Atlanta Metropolitan area.
-                </p>
-                <a
-                  href="https://kelseykodes.github.io/Gymder"
-                  class="btn btn-primary"
-                  >See it here</a
-                >
-              </div>
-            </div>
-          </div>
-          <div class="col">
-            <div class="card">
-              <div
-                class="bg-image hover-overlay ripple"
-                data-mdb-ripple-color="light"
-              >
-                <img src="./assets/img/quickwea.png" class="img-fluid" />
-                <a href="https://tallerdeldiablo.github.io/Quick-Weather-Finder/">
-                  <div
-                    class="mask"
-                    style="background-color: rgba(251, 251, 251, 0.15)"
-                  ></div>
-                </a>
-              </div>
-              <div class="card-body">
-                <h5 class="card-title">Weather Finder</h5>
-                <p class="card-text">
-                  The intention of this app is to allow users to search for the
-                  weather forecast in any city of their choice, using a weather API.
-                </p>
-                <a
-                  href="https://tallerdeldiablo.github.io/Quick-Weather-Finder/"
-                  class="btn btn-primary"
-                  >See it here</a
-                >
-              </div>
-            </div>
-          </div>
-          <div class="col">
-            <div class="card">
-              <div
-                class="bg-image hover-overlay ripple"
-                data-mdb-ripple-color="light"
-              >
-                <img src="./assets/img/appd-dayplanner.png" class="img-fluid" />
-                <a href="https://tallerdeldiablo.github.io/Workday-planner">
-                  <div
-                    class="mask"
-                    style="background-color: rgba(251, 251, 251, 0.15)"
-                  ></div>
-                </a>
-              </div>
-              <div class="card-body">
-                <h5 class="card-title">Work Day scheduler</h5>
-                <p class="card-text">
-                  This is a yellow pages-style website created with WordPress to
-                  search for and promote local businesses.
-                </p>
-                <a href="https://tallerdeldiablo.github.io/Workday-planner" class="btn btn-primary"
-                  >See it here</a
-                >
-              </div>
-            </div>
-          </div>
-        </div>
-        
-        <div class="row row-cols-1 row-cols-md-3 g-4">
-          <div class="col">
-            <div class="card">
-              <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
-                <img
-                  src="./assets/img/todo-page.png"
-                  class="img-fluid"
-                />
-                <a href="http://todologos.co/">
-                  <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
-                </a>
-              </div>
-              <div class="card-body">
-                <h5 class="card-title">Todologos</h5>
-                <p class="card-text">
-                  This is a yellow pages-style website created with WordPress to
-                  search for and promote local businesses.
-                </p>
-                <a href="http://todologos.co/" class="btn btn-primary">See it here</a>
-              </div>
-            </div>
-          </div>
-          <div class="col">
-            <div class="card">
-              <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
-                <img
-                  src="./assets/img/generator-page.png"
-                  class="img-fluid"
-                />
-                <a href="https://tallerdeldiablo.github.io/password-generator/">
-                  <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
-                </a>
-              </div>
-              <div class="card-body">
-                <h5 class="card-title">Password Generator</h5>
-                <p class="card-text">
-                  This is a website created with JS to generate a random password.
-                </p>
-                <a href="https://tallerdeldiablo.github.io/password-generator/" class="btn btn-primary">See it here</a>
-              </div>
-            </div>
-          </div>
-          <div class="col">
-            <div class="card">
-              <div class="bg-image hover-overlay ripple" data-mdb-ripple-color="light">
-                <img
-                  src="./assets/img/tkno.png"
-                  class="img-fluid"
-                />
-                <a href="https://mysterious-earth-01404.herokuapp.com/">
-                  <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
-                </a>
-              </div>
-              <div class="card-body">
-                <h5 class="card-title">Tech Blog</h5>
-                <p class="card-text">
-                  This is a blog similar to Wordpress, where the user can log in and make a post and comments or read others' posts when not logged in.
-                </p>
-                <a href="https://mysterious-earth-01404.herokuapp.com/" class="btn btn-primary">See it here</a>
-              </div>
-            </div>
-      <!------------------->
-    <footer class="main-footer"></footer>
-
-    <script
-      src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
-      integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
-      crossorigin="anonymous"
-    ></script>
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-Piv4xVNRyMGpqkS2by6br4gNJ7DXjqk09RmUpJ8jgGtD7zP9yug3goQfGII0yAns"
-      crossorigin="anonymous"
-    ></script>
-    <script src="./assets/js/script.js"></script>
-  </body>
+    <section id="skills" class="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <dl>
+        <div><dt>Front end</dt><dd>HTML, CSS, JavaScript, React</dd></div>
+        <div><dt>Back end</dt><dd>PHP, Node.js, REST, GraphQL</dd></div>
+        <div><dt>Data &amp; automation</dt><dd>MySQL, MariaDB, MongoDB, Salesforce Flow</dd></div>
+      </dl>
+    </section>
+  </main>
+</body>
 </html>

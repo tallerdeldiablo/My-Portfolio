@@ -1,36 +1,9 @@
-# My-Portfolio
-The objective of this web page is to show my work done in the programming area.
+# Ricardo Angulo | Coding projects
 
-The intention of this page was to create it with HTML, CSS and JS to make it responsive.
+A responsive portfolio of web applications, APIs, and integrations.
 
-- [Installation](#installation)
-- [Usage](#usage)
-- [Links](#links)
+- [Salesforce Lead Integration](https://github.com/tallerdeldiablo/Salesforce) — A web form creates a lead in Salesforce. A Flow schedules a follow-up task and sends the lead to a PHP webhook for storage in MariaDB.
+- [How Broke?](https://github.com/tallerdeldiablo/how-broke) — A team-built budgeting app. Add bills, update a budget, and see the spending chart change as you go.
+- [Digi-store](https://github.com/tallerdeldiablo/Digi-store) — A REST API for managing a product catalog. Create and update products, organize them by category, and assign tags.
 
-### my github stats
-[![Mystats](https://github-readme-stats.vercel.app/api/top-langs/?username=tallerdeldiablo)](https://github.com/tallerdeldiablo/Quiz)
-
-# Installation
-No installation needed
-
-The following link is for the live URL: https://tallerdeldiablo.github.io/My-Portfolio/
-
-
-## Usage
-
-Normal screen
-![image](https://user-images.githubusercontent.com/57916204/138568126-31f99c03-6a22-4798-b04a-c2d7c883b385.png)
-
-##
-Responsive
-
-![image](https://user-images.githubusercontent.com/57916204/138568241-56d3d292-95ea-4148-bfab-a8e594676257.png)
-
-
-
-## links
-https://www.linkedin.com/in/ricoding/
-
-
-
-
+Open `index.html` to view the portfolio locally. The page uses HTML and CSS and requires no build step.
